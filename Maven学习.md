@@ -2,6 +2,7 @@
 Maven主要做了两件事：
 * 统一开发规范与工具
 * 统一管理Jar包
+
 pom.xml文件是maven的核心配置文件，pom称为Project Object Model(项目对象模型)，用于描述整个Maven项目。
 # pom.xml文件格式
 * 1.modelVersion
