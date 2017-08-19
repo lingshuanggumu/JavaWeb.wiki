@@ -8,7 +8,7 @@
 * 接着，容器会读取\<filter\>，根据指定的类路径来实例化过滤器。
 * 以上都是在WEB项目还没有完全启动起来的时候就已经完成了的工作。如果系统中有Servlet，则Servlet是在第一次发起请求的时候被实例化的，而且一般不会被容器销毁，它可以服务于多个用户的请求。所以，Servlet的初始化都要比上面提到的那几个要迟。
 
-总的来说，web.xml的加载顺序是: \<context-param\>-\> \<listener\> -\> \<filter\> -\> \<servlet\>。其中，如果web.xml中出现了相同的元素，则按照在配置文件中出现的先后顺序来加载。
+总的来说，web.xml的加载顺序是: context-param-> listener -> filter -> servlet。其中，如果web.xml中出现了相同的元素，则按照在配置文件中出现的先后顺序来加载。
 # web.xml标签详解
 # 参考资料
 [Web.xml详解](http://blog.csdn.net/believejava/article/details/43229361)
