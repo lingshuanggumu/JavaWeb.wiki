@@ -28,10 +28,10 @@ springmvc是Spring的一个模块，提供web层解决方案(就与MVC设计架�
    * 处理器映射器
 
      在springmvc.xml中进行配置：
-     BeanNameURLHandlerMapping：根据url( xxx.action ) 匹配Spring容器的name。
+     BeanNameUrlHandlerMapping：根据url( xxx.action ) 匹配Spring容器的name。
      找到对应的Bean（程序员编写的Handler）
 
-      `<bean class="org.springframework.web.servlet.handler.BeanNameHandlerMapping" />`
+      `<bean class="org.springframework.web.servlet.handler.BeanNameUrlHandlerMapping" />`
    * 处理器适配器
 
      在springmvc.xml中配置：
