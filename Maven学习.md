@@ -13,6 +13,7 @@ pom.xml文件是maven的核心配置文件，pom称为Project Object Model(项�
 Maven构建的项目名，比如你的项目中有子项目，就可以使用"项目名-子项目名"的命名方式
 * 4.version
 版本号，SNAPSHOT意为快照，说明该项目还在开发中，是不稳定的版本。在Maven中很重要的一点是，groupId、artifactId、version三个元素生成了一个Maven项目的基本坐标，这非常重要。
+
 在上面的这些元素之外，还有一些元素，同样罗列一下：
 * 1.packing
 项目打包的类型，可以使用jar,war,rar,ear,pom，默认是jar
