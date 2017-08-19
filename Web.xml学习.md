@@ -68,6 +68,7 @@ Filter可认为是Servle的一种“加强版”，主要用于对用户请求re
 Servlet通常称为服务器端小程序，是运行在服务器端的程序，用于处理及响应客户的请求。Servlet是个特殊的java类，继承于HttpServlet。客户端通常只有GET和POST两种请求方式，Servlet为了响应则两种请求，必须重写doGet()和doPost()方法。大部分时候，Servlet对于所有的请求响应都是完全一样的，此时只需要重写service()方法即可响应客户端的所有请求。
 
 * welcome-file-list
+
 \<welcome-file-list\>包含一个子元素\<welcome-file\>，\<welcome-file\>用来指定首页文件名称。\<welcome-file-list\>元素可以包含一个或多个\<welcome-file\>子元素。如果在第一个\<welcome-file\>元素中没有找到指定的文件，Web容器就会尝试显示第二个，以此类推。
 # 参考资料
 [Web.xml详解](http://blog.csdn.net/believejava/article/details/43229361)
