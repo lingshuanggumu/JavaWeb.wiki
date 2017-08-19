@@ -11,6 +11,7 @@
 总的来说，web.xml的加载顺序是: context-param-> listener -> filter -> servlet。其中，如果web.xml中出现了相同的元素，则按照在配置文件中出现的先后顺序来加载。
 # web.xml标签详解
 * web-app
+
 部署描述符的根元素是web-app
 * display-name
 
