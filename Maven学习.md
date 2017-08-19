@@ -34,7 +34,6 @@ build表示与构建相关的配置，比如build下有finalName，表示的就�
 
 # Maven Build Goal
 选择Maven Build，第一次运行会出现Run Configurations对话框，主要是在Goals框中输入要编译出的目标文件，Goals的选项包括：
-
 * validate 
 * initialize 
 * generate-sources 
@@ -58,10 +57,11 @@ build表示与构建相关的配置，比如build下有finalName，表示的就�
 * verify 
 * install 
 * deploy
-如果goals不输入内容，编译的时候会提示
 
+如果goals不输入内容，编译的时候会提示
 [ERROR] No goals have been specified for this build. You must specify a valid lifecycle phase or a goal in the format.....
 
 # 参考资料：
 1. [Maven详解](http://www.cnblogs.com/hongwz/p/5456578.html)
 2. [eclipse 配置 maven 编译代码](http://blog.csdn.net/vah101/article/details/24660795)
+3. [maven3常用命令、java项目搭建、web项目搭建详细图解](http://blog.csdn.net/edward0830ly/article/details/8748986) 
