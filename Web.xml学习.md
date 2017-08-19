@@ -10,16 +10,15 @@
 
 总的来说，web.xml的加载顺序是: context-param-> listener -> filter -> servlet。其中，如果web.xml中出现了相同的元素，则按照在配置文件中出现的先后顺序来加载。
 # web.xml标签详解
-* 1. web-app
-
-部署描述符的根元素是/<web-app/>
-* 2. display-name
+* web-app
+部署描述符的根元素是web-app
+* display-name
 
 /<display-name/>test-hwp-web-application/</display-name/>定义了web应用的名称，可以在http://localhost:8080/manager/html中显示
-* 3. distibutable
+* distibutable
 
 /<distributable/>可以使用distributable元素来告诉servlet/JSP容器，Web容器中部署的应用程序适合在分布式环境下运行。
-* 4. context-param
+* context-param
 
 /<context-param/>元素含有一对参数名和参数值，用作应用的Servlet上下文初始化参数，参数名在整个Web应用中必须是惟一的，在web应用的整个生命周期中上下文初始化参数都存在，任意的Servlet和jsp都可以随时随地访问它。/<param-name/>子元素包含有参数名，而/<param-value/>子元素包含的是参数值。作为选择，可用/<description/>子元素来描述参数。
 # 参考资料
