@@ -4,7 +4,7 @@ Maven主要做了两件事：
 * 统一管理Jar包
 pom.xml文件是maven的核心配置文件，pom称为Project Object Model(项目对象模型)，用于描述整个Maven项目。
 # pom.xml文件格式
-* 1. modelVersion
+* 1.modelVersion
 当前Maven模型的版本号，对于Maven2和Maven3来说，它只能是4.0.0
 * 2.groupId
 顾名思义，这个应该是公司名或是组织名。一般来说groupId是由三个部分组成，每个部分之间以"."分隔，第一部分是项目用途，比如用于商业的就是"com"，用于非营利性组织的就　　是"org"；第二部分是公司名，比如"tengxun"、"baidu"、"alibaba"；第三部分是你的项目名
