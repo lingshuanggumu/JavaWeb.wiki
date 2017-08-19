@@ -40,6 +40,29 @@ ServletRequestAttributeListener：用于监听ServletRequest范围（request）�
 HttpSessionListener：用于监听用户session的开始和结束；
 
 HttpSessionAttributeListener：用于监听HttpSession范围（session）内属性的改变。
+* filter
+
+Filter可认为是Servle的一种“加强版”，主要用于对用户请求request进行预处理，也可以对Response进行后处理，是个典型的处理链。使用Filter的完整流程是：Filter对用户请求进行预处理，接着将请求HttpServletRequest交给Servlet进行处理并生成响应，最后Filter再对服务器响应HttpServletResponse进行后处理。Filter与Servlet具有完全相同的生命周期，且Filter也可以通过<init-param>来配置初始化参数，获取Filter的初始化参数则使用FilterConfig的getInitParameter()。
+
+换种说法，Servlet里有request和response两个对象，Filter能够在一个request到达Servlet之前预处理request，也可以在离开Servlet时处理response，Filter其实是一个Servlet链。以下是Filter的一些常见应用场合:
+
+(1)认证Filter
+
+(2)日志和审核Filter
+
+(3)图片转换Filter
+
+(4)数据压缩Filter
+
+(5)密码Filter
+
+(6)令牌Filter
+
+(7)触发资源访问事件的Filter
+
+(8)XSLT Filter
+
+(9)媒体类型链Filter
 
 
 # 参考资料
