@@ -25,11 +25,29 @@ springmvc是Spring的一个模块，提供web层解决方案(就与MVC设计架�
 * 在web.xml中配置前端控制器(\<servlet\>和DispatcherServlet)  
   在\<servlet\> -> \<init-param\> -> \<param-value\>标签中配置classpath:springmvc.xml
 * 在springmvc.xml中配置springmvc架构的三大组件(处理器映射器、处理器适配器、视图解析器)
-   * 处理器适配置
+   * 处理器映射器
+
      在springmvc.xml中进行配置：
      BeanNameURLHandlerMapping：根据url( xxx.action ) 匹配Spring容器的name。
      找到对应的Bean（程序员编写的Handler）
+
       `<bean class="org.springframework.web.servlet.handler.BeanNameHandlerMapping" />`
-   * 
+   * 处理器适配器
+
+     在springmvc.xml中配置：
+ 
+     `<bean class="org.springframework.web.servlet.mvc.SimpleControllerHandlerAdapter" />`
+
+     程序员编写Handler要根据所配置的适配器的要求编写。
+     SimpleControllerHandlerAdapter适配器要求：通过supports方法知道Handler必须要实现哪个接口  
+   * 编写Handler
+   * 配置Handler
+   
+     在springmvc.xml中配置Handler，由Spring管理Handler。
+
+     `<bean name="/itemList.action" class="lx.springmvc.first.ItemController">`
+    * 配置视图解析器
+      
+      `<bean class="org.springframework.web.servlet.view.InternalResourceViewResovler" />`
 # 参考资料
 1. [JAVAWEB开发之SpringMVC详解(一)——SpringMVC的框架原理、架构简介、与mybatis整合和注解方式的使用](http://blog.csdn.net/u013087513/article/details/73290717)
