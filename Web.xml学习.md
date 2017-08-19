@@ -22,5 +22,25 @@
 * context-param
 
 \<context-param\>元素含有一对参数名和参数值，用作应用的Servlet上下文初始化参数，参数名在整个Web应用中必须是惟一的，在web应用的整个生命周期中上下文初始化参数都存在，任意的Servlet和jsp都可以随时随地访问它。\<param-name\>子元素包含有参数名，而\<param-value\>子元素包含的是参数值。作为选择，可用\<description\>子元素来描述参数。
+* session-config
+
+\<session-config\> 用于设置容器的session参数.
+* listener
+
+\<listener\>为web应用程序定义监听器，监听器用来监听各种事件，比如：application和session事件，所有的监听器按照相同的方式定义，功能取决去它们各自实现的接口，常用的Web事件接口有如下几个：
+
+ServletContextListener：用于监听Web应用的启动和关闭；
+
+ServletContextAttributeListener：用于监听ServletContext范围（application）内属性的改变；
+
+ServletRequestListener：用于监听用户的请求；
+
+ServletRequestAttributeListener：用于监听ServletRequest范围（request）内属性的改变；
+
+HttpSessionListener：用于监听用户session的开始和结束；
+
+HttpSessionAttributeListener：用于监听HttpSession范围（session）内属性的改变。
+
+
 # 参考资料
 [Web.xml详解](http://blog.csdn.net/believejava/article/details/43229361)
